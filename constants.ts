@@ -1,0 +1,148 @@
+
+import { Language, TranslationSet, Category, Urgency } from './types';
+
+export const TRANSLATIONS: Record<Language, TranslationSet> = {
+  EN: {
+    welcome: "FIXORA",
+    tagline: "Where civic issues meet smart solutions",
+    citizenEntry: "Citizen Access",
+    authorityEntry: "Authority Portal",
+    reportIssue: "Report New Issue",
+    myComplaints: "My Reports",
+    dashboard: "Authority Dashboard",
+    analytics: "City Analytics",
+    category: "Category",
+    description: "Description",
+    location: "Location",
+    submit: "Submit Report",
+    cancel: "Cancel",
+    verificationFailed: "Validation Failed: Your photo/description doesn't match the selected category.",
+    verifySuccess: "AI Verification Passed!",
+    resolveIssue: "Resolve Issue",
+    approve: "Approve Resolution",
+    reopen: "Re-open Case",
+    feedbackHint: "Why is it not resolved? Please provide details...",
+    resolved: "Resolved",
+    notResolved: "Not Resolved",
+    resolutionTitle: "Resolution Verification",
+    resolutionDescription: "Compare the evidence and confirm if the city has resolved this issue.",
+    loginTitle: "Access Portal",
+    loginSubtitle: "Secure authentication required",
+    emailPlaceholder: "Email address / Mobile",
+    passwordPlaceholder: "Password",
+    loginAction: "Sign In",
+    categories: {
+      Streetlight: "Streetlight",
+      Garbage: "Garbage",
+      Water: "Water",
+      Road: "Road",
+      Sewage: "Sewage",
+      Encroachment: "Encroachment",
+      "Public Park": "Public Park",
+      "Stray Animals": "Stray Animals",
+      Others: "Others"
+    }
+  },
+  HI: {
+    welcome: "FIXORA",
+    tagline: "जहाँ नागरिक मुद्दे स्मार्ट समाधानों से मिलते हैं",
+    citizenEntry: "नागरिक पहुंच",
+    authorityEntry: "प्राधिकरण पोर्टल",
+    reportIssue: "नई समस्या की रिपोर्ट करें",
+    myComplaints: "मेरी रिपोर्ट",
+    dashboard: "प्राधिकरण डैशबोर्ड",
+    analytics: "शहर विश्लेषण",
+    category: "श्रेणी",
+    description: "विवरण",
+    location: "स्थान",
+    submit: "रिपोर्ट सबमिट करें",
+    cancel: "रद्द करें",
+    verificationFailed: "सत्यापन विफल: आपकी फ़ोटो/विवरण चुनी गई श्रेणी से मेल नहीं खाते।",
+    verifySuccess: "एआई सत्यापन सफल!",
+    resolveIssue: "समस्या का समाधान करें",
+    approve: "समाधान स्वीकृत करें",
+    reopen: "मामला फिर से खोलें",
+    feedbackHint: "यह क्यों नहीं सुलझा? कृपया विवरण दें...",
+    resolved: "सुलझ गया",
+    notResolved: "नहीं सुलझा",
+    resolutionTitle: "समाधान सत्यापन",
+    resolutionDescription: "प्रमाण की तुलना करें और पुष्टि करें कि क्या शहर ने इस मुद्दे को सुलझा लिया है।",
+    loginTitle: "पोर्टल एक्सेस",
+    loginSubtitle: "सुरक्षित प्रमाणीकरण आवश्यक",
+    emailPlaceholder: "ईमेल / मोबाइल",
+    passwordPlaceholder: "पासवर्ड",
+    loginAction: "साइन इन करें",
+    categories: {
+      Streetlight: "स्ट्रीटलाइट",
+      Garbage: "कचरा",
+      Water: "पानी",
+      Road: "सड़क",
+      Sewage: "सीवेज",
+      Encroachment: "अतिक्रमण",
+      "Public Park": "सार्वजनिक पार्क",
+      "Stray Animals": "लावारिस जानवर",
+      Others: "अन्य"
+    }
+  },
+  TE: {
+    welcome: "FIXORA",
+    tagline: "పౌర సమస్యలు స్మార్ట్ పరిష్కారాలను కలిసే చోటు",
+    citizenEntry: "పౌరుల ప్రవేశం",
+    authorityEntry: "అధికార పోర్టల్",
+    reportIssue: "కొత్త సమస్యను నివేదించండి",
+    myComplaints: "నా నివేదికలు",
+    dashboard: "అధికార డ్యాష్‌బోర్డ్",
+    analytics: "నగర విశ్లేషణ",
+    category: "వర్గం",
+    description: "వివరణ",
+    location: "స్థానం",
+    submit: "నివేదికను సమర్పించండి",
+    cancel: "రద్దు చేయండి",
+    verificationFailed: "ధృవీకరణ విఫలమైంది: మీ ఫోటో/వివరణ ఎంచుకున్న వర్గానికి సరిపోలలేదు.",
+    verifySuccess: "AI ధృవీకరణ విజయవంతమైంది!",
+    resolveIssue: "సమస్యను పరిష్కరించండి",
+    approve: "పరిష్కారాన్ని ఆమోదించండి",
+    reopen: "కేసును మళ్లీ తెరవండి",
+    feedbackHint: "ఎందుకు పరిష్కరించబడలేదు? దయచేసి వివరాలు అందించండి...",
+    resolved: "పరిష్కరించబడింది",
+    notResolved: "పరిష్కరించబడలేదు",
+    resolutionTitle: "పరిష్కార ధృవీకరణ",
+    resolutionDescription: "ఆధారాలను సరిపోల్చండి మరియు నగరం ఈ సమస్యను పరిష్కరించిందో లేదో నిర్ధారించండి.",
+    loginTitle: "ప్రవేశం",
+    loginSubtitle: "సురక్షిత ప్రమాణీకరణ అవసరం",
+    emailPlaceholder: "ఇమెయిల్ / మొబైల్",
+    passwordPlaceholder: "పాస్‌వర్డ్",
+    loginAction: "లాగిన్",
+    categories: {
+      Streetlight: "వీధి దీపం",
+      Garbage: "చెత్త",
+      Water: "నీరు",
+      Road: "రోడ్డు",
+      Sewage: "మురుగునీరు",
+      Encroachment: "ఆక్రమణ",
+      "Public Park": "పబ్లిక్ పార్క్",
+      "Stray Animals": "వీధి జంతువులు",
+      Others: "ఇతరాలు"
+    }
+  }
+};
+
+export const CATEGORIES: Category[] = [
+  'Streetlight', 
+  'Garbage', 
+  'Water', 
+  'Road', 
+  'Sewage', 
+  'Encroachment', 
+  'Public Park', 
+  'Stray Animals', 
+  'Others'
+];
+
+export const URGENCY_LEVELS: Urgency[] = [Urgency.NORMAL, Urgency.MEDIUM, Urgency.EMERGENCY];
+
+export const MOCK_GPS = {
+  lat: 17.3850,
+  lng: 78.4867,
+  address: "Hyderabad Smart City Zone 4"
+};

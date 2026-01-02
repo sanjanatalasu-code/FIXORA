@@ -1,0 +1,8 @@
+
+{
+  "name": "FIXORA - Smart Civic Solutions",
+  "description": "A high-fidelity civic-tech platform for citizens to report issues and authorities to manage resolutions with AI-powered verification.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
